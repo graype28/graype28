@@ -14,5 +14,3 @@ I work in cybersecurity, primarily focusing on threat intelligence, incident res
 
 **[velociraptor-docker](https://github.com/graype28/velociraptor-docker)**  
 Community-maintained Docker deployment of Velociraptor with pinned releases and automated cross-platform client packaging.
-
-[LinkedIn](https://www.linkedin.com/in/graysonbuchholz/)
